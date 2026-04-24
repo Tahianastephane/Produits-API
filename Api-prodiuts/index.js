@@ -14,7 +14,7 @@ app.use(bodyParser.json());
 const db = mysql.createConnection({
   host: 'localhost',
   user: 'root',
-  password: '', // mets ton mot de passe ici si nécessaire
+  password: '', 
   database: 'produitdb'
 });
 
